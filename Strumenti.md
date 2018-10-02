@@ -1,4 +1,4 @@
-#Cosa sono gli strumenti?
+# Cosa sono gli strumenti?
 Gli strumenti menzionati in questa applicazione (tools) sono apparecchiature che si trovano all’interno della struttura, più precisamente all’interno dei laboratori.
 Possono essere classificati in base alla categoria e al laboratorio di appartenenza.
 Per fare un esempio, il proiettore è uno strumento di cui un professore potrebbe avere bisogno, anziché girare per mezzo istituto cercando dov’è e per vedere se è libero, gli basterà cercarlo all’interno dell’applicazione.
