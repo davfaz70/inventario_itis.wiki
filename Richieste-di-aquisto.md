@@ -7,3 +7,6 @@ Ti basterà fare una richiesta d'aquisto riguardante ciò di cui credi che la sc
 # Chi può fare queste richieste?
 Le proposte di acquisto possono essere fatte dai professori registrati sulla piattaforma e anche dai tecnici di laboratorio registrati. 
 # Come i professori possono fare una richiesta?
+Nella pagina **strumenti** si trova un pulsante azzurro con scritto **Nuova richiesta**, tutto quello che c'è da fare è compilare i campi e premere "conferma". A questo punto il sistema si occuperà di notificare tutto agli amministratori.
+# Come i tecnici possono fare una nuova richiesta?
+Nella dashboard della loro area riservata basterà andare alla voce **richieste di acquisto**, compilare il form e confermare il tutto.
