@@ -1,8 +1,9 @@
 # Chi sono gli admin?
 Gli admin, o amministratori, sono tre personalità all'interno della scuola, l'applicazione prevede che ci siano 3 admin, cioè:
 1. Il preside
-2. Dsga
-3. Ata
+2. DSGA
+3. ATA
+
 Tutti e tre hanno gli stessi identici privilegi, ma è il DSGA che ricopre il ruolo principale, infatti sarà a lui che arriveranno tutte le notifiche riguardanti l'attività dell'inventario.
 
 # In che cosa si differenziano i ruoli?
