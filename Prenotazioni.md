@@ -6,3 +6,6 @@ Servono per permettere ai professori di:
 * Segnalare a Tecnici di laboratorio che uno strumento del loro laboratorio verrà usato, in quale data, da chi e per quale motivo.
 * Mantenere uno storico su chi, dove, quando e perché ha utilizzato determinati strumenti.
 
+# Come si effettuano?
+Possono essere fatte solo dai professori registrati sulla piattaforma.
+Basta andare nella pagina strumenti e cliccare sullo strumento desiderato, cliccare su prenota e selezionare data e ora di inizio e fine prenotazione, motivo e laboratorio, a questo punto basterà attendere che la prenotazione venga confermata da uno dei 3 amministratori.
