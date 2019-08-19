@@ -20,9 +20,9 @@ Quest'azione richiederà un cambiamento obbligatorio dell'identificativo dello s
 Qui si hanno 2 scelte:
 * Buttarlo via
 * Ripara o sostituisci
-## Buttarlo via
+### Buttarlo via
 Quest'azione ridurrà la quantità dei beni disponibili in base a quanti sono stati segnalati guasti (se sono stati segnalati guasti su 2 beni su 10 la quantità finale di quel bene ammonterà a 8)
-## Ripara o sostituisci 
+### Ripara o sostituisci 
 Stesso comportamento di Ripara per i beni con identificativo
 
 # Chi e come si effettua una segnalazione?
