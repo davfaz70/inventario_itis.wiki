@@ -8,7 +8,7 @@ Per ogni dettaglio vedere:
 # Azioni
 La piattaforma permette di creare e gestire:
 * [Prenotazioni](https://github.com/davfaz70/inventario_itis/wiki/Prenotazioni)
-* [Richieste d'acquisto](https://github.com/davfaz70/inventario_itis/wiki/Richieste-di-acquisto)
+* [Richieste d'acquisto](https://github.com/davfaz70/inventario_itis/wiki/Richieste-di-aquisto)
 * [Segnalazioni](https://github.com/davfaz70/inventario_itis/wiki/Segnalazioni)
 
 # Scopo
