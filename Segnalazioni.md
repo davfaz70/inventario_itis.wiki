@@ -10,7 +10,7 @@ Quando si guasta uno strumento inventariabile gli admin hanno di fronte 3 scelte
 * Ripararlo (se possibile)
 * Sostituirlo con un altro
 ### Buttarlo via
-Quest'azione eliminerà il bene dall'inventario e le relative prenotazioni, segnalazioni e documentazione, se si rientrerà in futuro di un bene uguale lo si dovrà reinserire da zero.
+Quest'azione eliminerà il bene dall'inventario e le relative prenotazioni, segnalazioni e documentazione, se si rientrerà in futuro in possesso di un bene uguale lo si dovrà reinserire da zero.
 ### Ripararlo
 **Dopo** che il bene è stato riparato, se si sceglie quest'azione, essa eliminerà **solo** la segnalazione
 ### Sostituirlo
