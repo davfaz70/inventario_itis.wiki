@@ -1,0 +1,2 @@
+# Prime operazioni
+La prima cosa da fare in assoluto è far registrare 3 admin per la piattaforma, quindi tre persone diverse dovranno registrarsi ognuna con il proprio ruolo. Per farlo basta andare nel pannello Admin in alto a destra, poi su **Sign up** e compilare i dati.![Immagine](https://github.com/davfaz70/inventario_itis/blob/master/wiki/admin_login.png)
