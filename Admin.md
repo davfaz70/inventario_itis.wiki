@@ -11,3 +11,18 @@ Tutti e tre hanno gli stessi privilegi, cambia l'arrivo delle notifiche per emai
 
 # Chi deve ricoprire quei ruoli?
 È fondamentale che a ricoprire il ruolo di preside sia necessariamente il preside dell'istituto, per via delle azioni che deve compiere, mentre per quanto riguarda i ruoli di DSGA e ATA possono essere ricoperti dalla stessa persona (anche se non è pratico) o da due persone che sono in grado di gestire l'inventario.
+
+# Quali sono i privilegi degli admin?
+Gli admin possono:
+* Autorizzare professori ad effettuare operazioni
+* Autorizzare tecnici ad accedere
+* Confermare o rifiutare prenotazioni
+* Gestire le [Richieste di acquisto](https://github.com/davfaz70/inventario_itis/wiki/Richieste-d'acquisto-(Admin))
+* Inserire nuovi strumenti
+* Inserire nuovi laboratori
+* Creare, modificare e cancellare delle categorie
+* Gestire le [segnalazioni](https://github.com/davfaz70/inventario_itis/wiki/Segnalazioni)
+Tutti e tre i ruoli hanno questi privilegi.
+
+
+
