@@ -17,3 +17,6 @@ La piattaforma consente di perseguire diversi scopi:
 * Mantenere uno storico di chi ha usato cosa, perché, dove e quando.
 * Rendere più facile e immediato la richiedere nuovi beni, con aggiornamenti costanti sullo stato della propria richiesta.
 * Sapere in anticipo se ci sono dei guasti, ricevendo notifiche su ogni nuova segnalazione di malfunzionamenti
+
+# Per iniziare
+[Primi passi](https://github.com/davfaz70/inventario_itis/wiki/Primi-passi)
