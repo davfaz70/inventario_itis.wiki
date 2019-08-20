@@ -10,7 +10,7 @@ Quali servizi hanno?
 * Possono effettuare prenotazioni da qualsiasi dispositivo in qualunque momento
 * Risparmiano tempo nel fare richieste di acquisto compilandole in un semplice form
 
-# Come usa la piattaforma 
+# Come usare la piattaforma 
 I professori hanno due possibilità per registrarsi:
 * Usare nome utente e password
 * Usare il proprio account Google
