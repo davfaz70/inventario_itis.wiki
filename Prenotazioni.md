@@ -9,4 +9,5 @@ Servono per permettere ai professori di:
 # Come si effettuano?
 Possono essere fatte solo dai professori registrati sulla piattaforma.
 Basta andare nella pagina strumenti e cliccare sullo strumento desiderato, cliccare su prenota e selezionare data e ora di inizio e fine prenotazione, motivo e laboratorio.
+
 Se si tratta di uno strumento per il quale non è attiva la modalità "prenotazione veloce" bisognerà attendere che la prenotazione venga confermata da uno dei 3 amministratori, se invece la modalità è attiva la prenotazione sarà confermata immediatamente dal sistema.
