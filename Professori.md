@@ -15,13 +15,13 @@ I professori hanno due possibilità per registrarsi:
 * Usare nome utente e password
 * Usare il proprio account Google
 
-## Usare nome utente e password
+### Usare nome utente e password
 Nel menù di navigazione dell’app è presente il bottone “prof”, cliccando qui si arriverà a una schermata di login con 3 bottoni in basso, basta andare sul bottone “registrati” e compilare il form scegliendo una password.
 Una volta scelta la password e l’email da usare sulla piattaforma, verrà mandato un messaggio di conferma all’email che avete usato per registrarvi, cliccate sul link “Confirm my account” e potete finalmente accedere all’app.
 Ora non vi resta che aspettare che l’admin vi autorizzi ad effettuare operazioni.
 
-## Usare il proprio account Google
+### Usare il proprio account Google
 Basta andare nella schermata di login per i professori e cliccare sul pulsante “Accedi con Google”, dato il proprio consenso non resta che aspettare che l’admin vi autorizzi ad effettuare operazioni.
 
-# Perché devo aspettare che l'admin mi autorizzi?
+## Perché devo aspettare che l'admin mi autorizzi?
 Essendo una piattaforma pubblica, **chiunque** può registrarsi, quindi per prevenire prenotazioni e richieste fatte da chissà chi solo l’admin può autorizzare persone che conosce.
