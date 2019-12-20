@@ -1,4 +1,4 @@
-# Come vengono gestite le richieste da parte degli admin?
+## Come vengono gestite le richieste da parte degli admin?
 Ecco illustrato passo dopo passo come vengono gestite le richieste:
 * Un utente (professore o tecnico) effettua una richiesta
 * Quando preme il pulsante "conferma", arriva una notifica a chi ricopre il ruolo di preside.
