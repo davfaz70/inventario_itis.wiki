@@ -1,8 +1,8 @@
 # Chi sono gli admin?
 Gli admin, o amministratori, sono tre personalità all'interno della scuola, l'applicazione prevede che ci siano 3 admin, cioè:
-1. Il preside
-2. DSGA
-3. ATA
+1. [Il preside](https://github.com/davfaz70/inventario_itis/wiki/Preside-(ruolo))
+2. [DSGA](https://github.com/davfaz70/inventario_itis/wiki/DSGA-(ruolo))
+3. [ATA](https://github.com/davfaz70/inventario_itis/wiki/ATA-(ruolo))
 
 Tutti e tre hanno gli stessi identici privilegi, ma è il DSGA che ricopre il ruolo principale, infatti sarà a lui che arriveranno tutte le notifiche riguardanti l'attività dell'inventario.
 
