@@ -6,7 +6,10 @@ Il suo compito principale è fare tutto.
 Al DSGA arriveranno:
 * Le notifiche per le nuove prenotazioni (e dovrà confermarle o rifiutarle)
 * Le notifiche di strumenti guasti (e dovrà gestirle)
-Dovrà inserire nuovi strumenti, nuovi laboratori e autorizzare professori e tecnici.
+* Notifiche di nuovi professori registrati sulla piattaforma (dovrà vedere se si tratta davvero di professori e in tal caso autorizzarli)
+* Notifiche di nuovi tecnici registrati sulla piattaforma (dovrà vedere se si tratta davvero di tecnici e in tal caso autorizzarli e assegnarli a uno o più laboratori)
+
+Dovrà inserire nuovi strumenti, nuovi laboratori e nuove categorie.
 
 Tutte le azioni descritte in precedenza possono essere effettuate anche dagli altri due amministratori, tuttavia la responsabilità principale è del DSGA
  
