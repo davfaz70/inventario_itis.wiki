@@ -9,6 +9,7 @@ Per fare un esempio, il proiettore è uno strumento di cui un professore potrebb
 Uno strumento può possedere un identificativo, cioè un codice che identifica in modo unico proprio quello strumento, se la scuola possiede tre proiettori uguali, si verranno a creare tre strumenti con tre identificativi diversi e nome uguale, per mantenere lo storico delle prenotazioni su ogni proiettore.
 
 Altri strumenti non hanno bisogno di identificativo, se la scuola possiede 20 palloni uguali nella palestra, non li classifica uno ad uno, ma creerà un solo strumento chiamato “pallone” con quantità 20.
+
 Per questo motivo la quantità di uno strumento che possiede l’identificativo deve essere per forza 1.
 
 ## Cos'è la prenotazione veloce?
