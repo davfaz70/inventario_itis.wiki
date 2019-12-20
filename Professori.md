@@ -8,7 +8,7 @@ Quali servizi hanno?
 * Ricevono instantaneamente tramite email notifiche sullo stato delle loro prenotazioni e delle loro richieste di acquisto
 * Ottengono la sicurezza di avere lo strumento libero per tutto il periodo che hanno scelto se la prenotazione è stata confermata
 * Possono effettuare prenotazioni da qualsiasi dispositivo in qualunque momento
-* Risparmiano tempo nel fare richieste di acquisto compilandole in un semplice form
+* Risparmiano tempo nel fare richieste di acquisto compilandole in un semplice form online
 
 ## Come usare la piattaforma 
 I professori hanno due possibilità per registrarsi:
